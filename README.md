@@ -1,5 +1,7 @@
 ### EX1 Creation of Employee, Weather dataset in WEKA Data Mining and Analysis Tool and perform Preprocessing
-### DATE :10/10/2026
+### DATE: 10-10-2026
+### REGISTER NUMBER: 212224230302
+### NAME : Vignesh.P
 ### AIM: 
   To Create Employee, Weather dataset in WEKA Data Mining and Analysis Tool and perform preprocessing
 ### PROCEDURE: 
@@ -53,10 +55,14 @@ rainy,75.0,80.0,false,yes
 8) Click on edit button which shows employee table on weka.
 
 ### OUTPUT:
-<img width="1227" height="732" alt="image" src="https://github.com/user-attachments/assets/17ab6f4e-3a77-4742-8233-e33426faa1af" />
 
+Employee Data
 
+<img width="1453" height="866" alt="image" src="https://github.com/user-attachments/assets/6ca59b39-962d-4f61-99e3-b090ed8baa5d" />
 
+Weather Data
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/17d3dc02-8630-432c-98a3-8a2cd7a5983c" />
 
 ### PREPROCESSING
 ### Procedure:
@@ -77,7 +83,8 @@ rainy,75.0,80.0,false,yes
 14) Click on the Edit button, it shows a new Weather Table on Weka.
 
 ### OUTPUT:
-<img width="1221" height="735" alt="image" src="https://github.com/user-attachments/assets/6bd04f67-1f86-408d-8b3d-d89539b94656" />
+
+<img width="1234" height="746" alt="image" src="https://github.com/user-attachments/assets/674c2124-ff55-4339-8093-580b51281dd6" />
 
 ### 2) Remove -> Pre-Processing Technique:
 
@@ -94,7 +101,8 @@ rainy,75.0,80.0,false,yes
 11) Click on the Edit button, it shows a new Weather Table on Weka.
 
 ### OUTPUT:
-<img width="1227" height="728" alt="image" src="https://github.com/user-attachments/assets/dbfe3fc8-aef4-4937-8342-55d1ada0a501" />
+
+<img width="1228" height="738" alt="image" src="https://github.com/user-attachments/assets/aae863e2-9bec-4b50-a9e9-ad9c6053c5bf" />
 
 ### Normalize -> Pre-Processing Technique:
 
@@ -111,7 +119,8 @@ rainy,75.0,80.0,false,yes
 11) Click on the Edit button, it shows a new Weather Table with normalized values on Weka.
 
 ### OUTPUT:
-<img width="1217" height="728" alt="image" src="https://github.com/user-attachments/assets/332f907f-96c4-46ba-9c31-458fe2b3df21" />
+
+<img width="1234" height="736" alt="image" src="https://github.com/user-attachments/assets/01128606-f9b5-4c36-bf2b-49a0dce3f0f2" />
 
 ### RESULT: 
   Thus the program for generating employee and weather datasets has been developed, and preprocessing has been accomplished successfully.
